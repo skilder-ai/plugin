@@ -10,6 +10,7 @@
 [![Release](https://img.shields.io/github/v/release/skilder-ai/plugin?label=release&color=06b6d4)](https://github.com/skilder-ai/plugin/releases/latest)
 [![License: MIT](https://img.shields.io/github/license/skilder-ai/plugin?color=0a0a0a)](LICENSE)
 [![Works with](https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20Codex%20%C2%B7%20ChatGPT%20%C2%B7%20Copilot%20%C2%B7%20Cursor%20%C2%B7%20Gemini%20CLI-65d0ea)](#install)
+[![skilder.ai MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/ai.skilder/skilder/badges/score.svg)](https://glama.ai/mcp/connectors/ai.skilder/skilder)
 
 > Think Spotify for AI plugins: your own plugin marketplace, streamed. Build skills, MCP servers and MCP Apps in a [Skilder workspace](https://skilder.ai), and every agent connected through this plugin runs the published version on its next task: one install, no per-machine config, nothing to sync.
 
